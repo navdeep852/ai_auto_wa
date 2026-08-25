@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grovyx | WhatsApp AI Lead Automation & Google Sheets CRM</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Glassmorphism Styling -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- Top Header -->
+    <header>
+      <div class="brand">
+        <div class="brand-logo">G</div>
+        <div class="brand-info">
+          <h1>Grovyx Automation Control</h1>
+          <p>WhatsApp AI Lead Qualification & Google Sheets Pipeline</p>
+        </div>
+      </div>
+      
+      <div class="header-status">
+        <div class="status-badge" id="waStatusBadge">
+          <span class="status-dot connecting" id="waStatusDot"></span>
+          <span id="waStatusText">WhatsApp: Connecting...</span>
+        </div>
+        <div class="status-badge" id="sheetsStatusBadge">
+          <span class="status-dot" id="sheetsStatusDot"></span>
+          <span id="sheetsStatusText">Google Sheets: Ready</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="tabs-nav">
+      <button class="tab-btn active" data-tab="overview">
+        📊 Overview Analytics
+      </button>
+      <button class="tab-btn" data-tab="whatsapp">
+        📱 WhatsApp QR & Control
+      </button>
+      <button class="tab-btn" data-tab="crm">
+        📋 Lead CRM & Sheets Sync
+      </button>
+      <button class="tab-btn" data-tab="simulator">
+        💬 Live WhatsApp Simulator
+      </button>
+      <button class="tab-btn" data-tab="settings">
+        ⚙️ Settings & Knowledgebase
+      </button>
+    </nav>
+
+    <!-- TAB 1: OVERVIEW -->
+    <div class="tab-content active" id="tab-overview">
+      <div class="grid-stats">
+        <div class="stat-card">
+          <div class="stat-title">Total Inbound Leads</div>
+          <div class="stat-value" id="statTotalLeads">0</div>
+          <div class="stat-sub">Across all channels</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">Web Development</div>
+          <div class="stat-value" id="statWebLeads">0</div>
+          <div class="stat-sub">Next.js & Full-stack apps</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">App Development</div>
+          <div class="stat-value" id="statAppLeads">0</div>
+          <div class="stat-sub">iOS & Android React Native</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">AI & Automations</div>
+          <div class="stat-value" id="statAiLeads">0</div>
+          <div class="stat-sub">WhatsApp & Workflow bots</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">Hot / Qualified Leads</div>
+          <div class="stat-value" id="statHotLeads" style="color: var(--accent-emerald);">0</div>
+          <div class="stat-sub">Ready for proposal</div>
+        </div>
+      </div>
+
+      <!-- Live Pipeline Summary Card -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">⚡ Real-Time Agency Lead Pipeline</h2>
+          <button class="btn btn-primary" onclick="window.app.syncToSheets()">
+            📤 Sync All to Google Sheets
+          </button>
+        </div>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+          Grovyx AI automatically greets incoming WhatsApp leads, identifies target service requirements (Web Dev, App Dev, AI Automation), collects budget and timeline expectations, and logs entries directly to Google Sheets.
+        </p>
+        
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>Lead ID</th>
+                <th>Name / Phone</th>
+                <th>Service Needed</th>
+                <th>Budget / Timeline</th>
+                <th>Lead Status</th>
+                <th>Key Requirements</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="overviewLeadsTable">
+              <tr>
+                <td colspan="7" style="text-align: center; color: var(--text-dim);">Loading Grovyx leads...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: WHATSAPP QR & CONTROL -->
+    <div class="tab-content" id="tab-whatsapp">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">📱 WhatsApp Baileys Connection Gateway</h2>
+          <button class="btn btn-secondary" onclick="window.app.reconnectWhatsApp()">
+            🔄 Refresh Connection
+          </button>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+          <div class="qr-container">
+            <div class="qr-box" id="qrBox">
+              <div style="height: 100%; display: flex; align-items: center; justify-content: center; color: var(--text-dim); text-align: center;">
+                Connecting to Baileys Gateway...
+              </div>
+            </div>
+            <h3 id="qrStatusHeading" style="font-size: 1.1rem; margin-bottom: 0.4rem;">Scan QR Code with WhatsApp</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); max-width: 320px;">
+              Open WhatsApp on your mobile phone > Linked Devices > Link a Device, and scan the QR code above to activate Grovyx AI Agent.
+            </p>
+          </div>
+
+          <div>
+            <h3 style="font-size: 1.05rem; margin-bottom: 1rem; color: var(--text-main);">Instructions & Setup Guide:</h3>
+            <ul style="color: var(--text-muted); font-size: 0.9rem; padding-left: 1.25rem; line-height: 1.8;">
+              <li><strong>Multi-Device Auth:</strong> Session is securely saved locally in <code>auth_info_baileys/</code>.</li>
+              <li><strong>Auto-Reconnection:</strong> The system automatically maintains connection across restarts.</li>
+              <li><strong>Lead Auto-Capture:</strong> Every incoming individual WhatsApp chat is automatically greeted & qualified.</li>
+              <li><strong>Instant Testing:</strong> Use the <em>Live WhatsApp Simulator</em> tab to test bot logic without scanning!</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: LEAD CRM & GOOGLE SHEETS SYNC -->
+    <div class="tab-content" id="tab-crm">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">📋 Grovyx Lead CRM Database</h2>
+          <div style="display: flex; gap: 0.75rem;">
+            <button class="btn btn-primary" onclick="window.app.syncToSheets()">
+              📊 Export / Sync to Google Sheets
+            </button>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>Lead ID</th>
+                <th>Client Details</th>
+                <th>Service Required</th>
+                <th>Budget & Timeline</th>
+                <th>Status & Score</th>
+                <th>Google Sheets Sync</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="crmLeadsTable">
+              <tr>
+                <td colspan="7" style="text-align: center; color: var(--text-dim);">Loading lead database...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: LIVE WHATSAPP SIMULATOR -->
+    <div class="tab-content" id="tab-simulator">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">💬 Live WhatsApp Chat Simulator (Sandbox)</h2>
+          <span style="font-size: 0.85rem; color: var(--accent-cyan); background: rgba(6, 182, 212, 0.15); padding: 0.3rem 0.8rem; border-radius: 20px;">
+            Instant Testing Mode
+          </span>
+        </div>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem;">
+          Test how Grovyx AI converses with prospective clients, qualifies leads, extracts budget/requirements, and prepares Google Sheets entries!
+        </p>
+
+        <div class="simulator-layout">
+          <!-- WhatsApp Phone Mockup -->
+          <div class="phone-mock">
+            <div class="phone-header">
+              <div class="avatar">G</div>
+              <div>
+                <div style="font-weight: 600; font-size: 0.95rem;">Grovyx AI Agency Bot</div>
+                <div style="font-size: 0.75rem; color: var(--accent-emerald);">Online | Lead Specialist</div>
+              </div>
+            </div>
+
+            <div class="phone-messages" id="simMessages">
+              <div class="msg-bubble msg-incoming">
+                👋 Hello! Welcome to **Grovyx Agency**. Send us a message (e.g., *"Hi, I want a web app for my business"*) to start the interactive test!
+              </div>
+            </div>
+
+            <div class="phone-input-bar">
+              <input type="text" id="simInput" placeholder="Type a WhatsApp message to Grovyx AI..." onkeypress="if(event.key==='Enter') window.app.sendSimMessage()">
+              <button class="btn btn-primary" onclick="window.app.sendSimMessage()" style="padding: 0.6rem 1rem;">
+                Send ➔
+              </button>
+            </div>
+          </div>
+
+          <!-- Real-Time Extracted State Panel -->
+          <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid var(--border-color); border-radius: 16px; padding: 1.25rem;">
+            <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 1rem; color: var(--accent-cyan);">
+              🔍 Live Lead State Extraction
+            </h3>
+
+            <div class="form-group">
+              <label>Client Name</label>
+              <input type="text" class="form-control" id="simExtractedName" readonly value="Simulator Lead">
+            </div>
+            <div class="form-group">
+              <label>Service Identified</label>
+              <input type="text" class="form-control" id="simExtractedService" readonly value="TBD">
+            </div>
+            <div class="form-group">
+              <label>Budget & Timeline</label>
+              <input type="text" class="form-control" id="simExtractedBudget" readonly value="TBD">
+            </div>
+            <div class="form-group">
+              <label>Lead Qualification Score</label>
+              <input type="text" class="form-control" id="simExtractedScore" readonly value="In Progress">
+            </div>
+            <div class="form-group">
+              <label>Google Sheet Status</label>
+              <div id="simSheetBadge" style="font-size: 0.85rem; color: var(--accent-emerald); padding-top: 0.2rem;">
+                Auto-Save Enabled
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 5: SETTINGS & KNOWLEDGEBASE -->
+    <div class="tab-content" id="tab-settings">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">⚙️ Google Sheets Integration Settings</h2>
+        </div>
+
+        <form id="settingsForm" onsubmit="window.app.saveSettings(event)">
+          <div class="form-group">
+            <label>Google Sheet ID (From Sheet URL)</label>
+            <input type="text" class="form-control" id="cfgSheetId" placeholder="e.g. 1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms">
+            <span style="font-size: 0.75rem; color: var(--text-muted);">
+              Found in your sheet URL: https://docs.google.com/spreadsheets/d/<strong>YOUR_SPREADSHEET_ID</strong>/edit
+            </span>
+          </div>
+
+          <div class="form-group">
+            <label>Sheet Tab Name</label>
+            <input type="text" class="form-control" id="cfgSheetName" value="Grovyx Leads" placeholder="Grovyx Leads">
+          </div>
+
+          <div class="form-group">
+            <label>Google Service Account Email</label>
+            <input type="email" class="form-control" id="cfgServiceEmail" placeholder="grovyx-sheets@your-project.iam.gserviceaccount.com">
+          </div>
+
+          <div class="form-group">
+            <label>Service Account Private Key (PEM format)</label>
+            <textarea class="form-control" id="cfgPrivateKey" rows="4" placeholder="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            💾 Save Settings & Test Connection
+          </button>
+        </form>
+      </div>
+
+      <!-- Live Terminal Event Logs Card -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">🖥️ Live System Terminal Stream</h3>
+        </div>
+        <div class="logs-terminal" id="terminalLogs">
+          <div class="log-line log-info">[SYSTEM] Grovyx AI Lead Automation initialized and ready.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Frontend Logic Scripts -->
+  <script src="config.js"></script>
+  <script src="js/chatSimulator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

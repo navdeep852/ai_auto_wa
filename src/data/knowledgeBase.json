@@ -1,0 +1,66 @@
+{
+  "agency": {
+    "name": "Grovyx",
+    "fullName": "Grovyx Digital Solutions",
+    "tagline": "Your Business, build for growth online.",
+    "website": "https://grovyx.vercel.app/",
+    "email": "contact@grovyx.com",
+    "phone": "+91 9196030565"
+  },
+  "version": "3.0",
+  "serviceMappings": {
+    "1": {
+      "id": "web-development",
+      "name": "Web Development & Web Apps",
+      "keywords": ["1", "option 1", "first", "1st", "web", "website", "web dev", "web development", "web app", "landing", "frontend", "react", "next.js"],
+      "highlights": [
+        "Custom React/Next.js Web Applications & High-Converting Landing Pages",
+        "Full Responsive UI/UX with SEO, Speed, & Performance Tuning",
+        "Built-in CMS & Admin Dashboard with Cloud Hosting Setup"
+      ]
+    },
+    "2": {
+      "id": "mobile-apps",
+      "name": "Mobile & Web App Development",
+      "keywords": ["2", "option 2", "second", "2nd", "mobile", "app", "mobile app", "apps", "ios", "android", "flutter", "react native"],
+      "highlights": [
+        "Cross-platform iOS & Android apps built with React Native & Flutter",
+        "Custom cloud backend, real-time data sync, & push notifications",
+        "App Store & Google Play Store publishing with offline capabilities"
+      ]
+    },
+    "3": {
+      "id": "ai-whatsapp",
+      "name": "AI & WhatsApp Automation",
+      "keywords": ["3", "option 3", "third", "3rd", "ai", "whatsapp", "automation", "bot", "bots", "chatbot", "agents"],
+      "highlights": [
+        "Custom AI Assistants & WhatsApp Business Automation bots",
+        "Google Sheets, CRM sync, & automated lead intake workflows",
+        "24/7 intelligent response handling & workflow triggers"
+      ]
+    },
+    "4": {
+      "id": "analytics",
+      "name": "Business Insights & Analytics",
+      "keywords": ["4", "option 4", "fourth", "4th", "analytics", "dashboard", "dashboards", "bi", "insights", "metrics"],
+      "highlights": [
+        "Custom BI dashboards & real-time business performance tracking",
+        "Multi-source data aggregation & executive KPI metrics",
+        "Automated reporting suites for revenue & operations"
+      ]
+    },
+    "5": {
+      "id": "custom-software",
+      "name": "Custom Software & Retainers",
+      "keywords": ["5", "option 5", "fifth", "5th", "custom", "software", "retainer", "retainers", "saas", "backend", "microservices"],
+      "highlights": [
+        "Scalable cloud microservices, SaaS platforms, & database design",
+        "Dedicated monthly engineering retainer & workflow tools",
+        "Enterprise security audits & API infrastructure"
+      ]
+    }
+  },
+  "guardrails": {
+    "websiteLink": "https://grovyx.vercel.app/"
+  }
+}

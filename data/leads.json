@@ -1,0 +1,219 @@
+[
+  {
+    "id": "GRV-1001",
+    "timestamp": "2026-08-11T16:04:07.198Z",
+    "name": "Alex Turner",
+    "phone": "+1 (555) 019-2834",
+    "service": "Web Development & Web Apps",
+    "budget": "$2,500 - $5,000",
+    "timeline": "3 Weeks",
+    "status": "Hot",
+    "summary": "E-commerce platform build with Next.js & Payment Gateway integration.",
+    "score": "Hot (95/100)",
+    "lastInteraction": "2026-08-11T16:04:07.199Z",
+    "syncedToSheets": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, I need a modern web development team for my brand."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello Alex! Welcome to Grovyx. We specialize in high-performance Web Apps..."
+      }
+    ]
+  },
+  {
+    "id": "GRV-1002",
+    "timestamp": "2026-08-11T13:04:07.199Z",
+    "name": "Sarah Chen",
+    "phone": "+1 (555) 438-9912",
+    "service": "Mobile App Development (iOS & Android)",
+    "budget": "$5,000+",
+    "timeline": "6 Weeks",
+    "status": "Qualified",
+    "summary": "Cross-platform React Native healthcare client app with real-time sync.",
+    "score": "Qualified (85/100)",
+    "lastInteraction": "2026-08-11T13:04:07.199Z",
+    "syncedToSheets": false,
+    "history": []
+  },
+  {
+    "id": "GRV-1003",
+    "timestamp": "2026-08-11T06:04:07.199Z",
+    "name": "Marcus Vance",
+    "phone": "+1 (555) 782-1102",
+    "service": "AI Agents & Business Automation",
+    "budget": "$1,000 - $2,500",
+    "timeline": "2 Weeks",
+    "status": "New",
+    "summary": "Customer support AI agent & CRM sync via WhatsApp.",
+    "score": "Warm (70/100)",
+    "lastInteraction": "2026-08-11T06:04:07.199Z",
+    "syncedToSheets": false,
+    "history": []
+  },
+  {
+    "name": "Navdeep",
+    "phone": "918176013733",
+    "service": "analytics",
+    "status": "In Progress",
+    "id": "GRV-4392",
+    "timestamp": "2026-08-11T18:05:19.800Z",
+    "lastInteraction": "2026-08-25T11:47:51.646Z",
+    "syncedToSheets": false,
+    "summary": "Captured Contact Info: Name=Navdeep, CallbackNumber=9977326580",
+    "budget": "Hshh",
+    "timeline": "Flexible",
+    "score": "Qualified (85/100)",
+    "callbackPhone": "9977326580"
+  },
+  {
+    "phone": "+1 (555) 987-6543",
+    "name": "Navdeeo",
+    "service": "Web Development",
+    "status": "Qualified",
+    "id": "GRV-9939",
+    "timestamp": "2026-08-12T16:07:35.304Z",
+    "lastInteraction": "2026-08-23T02:41:08.042Z",
+    "syncedToSheets": false,
+    "summary": "kya batau ab",
+    "budget": "₹2000",
+    "timeline": "Flexible",
+    "score": "Qualified"
+  },
+  {
+    "phone": "+919876543201",
+    "name": "Vikram",
+    "service": "Web Development",
+    "status": "In Progress",
+    "id": "GRV-9970",
+    "timestamp": "2026-08-23T02:06:07.635Z",
+    "lastInteraction": "2026-08-23T02:06:07.635Z",
+    "syncedToSheets": false
+  },
+  {
+    "phone": "+919876543202",
+    "name": "Aarav",
+    "service": "Custom Project (नमस्ते, वेब डेवलपमेंट की फीस कितनी है?)",
+    "status": "In Progress",
+    "id": "GRV-8342",
+    "timestamp": "2026-08-23T02:06:07.649Z",
+    "lastInteraction": "2026-08-23T02:06:07.649Z",
+    "syncedToSheets": false
+  },
+  {
+    "phone": "+919999742221",
+    "name": "Navdeep",
+    "id": "GRV-6355",
+    "timestamp": "2026-08-23T02:22:22.287Z",
+    "lastInteraction": "2026-08-23T02:22:25.354Z",
+    "syncedToSheets": false,
+    "service": "Web Development",
+    "status": "In Progress"
+  },
+  {
+    "phone": "+919999073281",
+    "name": "Navdeep",
+    "id": "GRV-3970",
+    "timestamp": "2026-08-23T02:27:53.329Z",
+    "lastInteraction": "2026-08-23T02:27:56.370Z",
+    "syncedToSheets": false,
+    "service": "Web Development",
+    "status": "In Progress"
+  },
+  {
+    "phone": "+919666748796",
+    "name": "Navdeep",
+    "id": "GRV-3778",
+    "timestamp": "2026-08-23T02:55:48.876Z",
+    "lastInteraction": "2026-08-23T02:55:50.409Z",
+    "syncedToSheets": false,
+    "service": "Web Development",
+    "status": "In Progress"
+  },
+  {
+    "phone": "+919876543210",
+    "name": "Rohan",
+    "id": "GRV-7762",
+    "timestamp": "2026-08-25T09:07:53.897Z",
+    "lastInteraction": "2026-08-25T11:07:27.296Z",
+    "syncedToSheets": false,
+    "service": "web-development",
+    "status": "In Progress"
+  },
+  {
+    "phone": "+919900112233",
+    "name": "Karan",
+    "service": "Web Development & Web Apps",
+    "status": "In Progress",
+    "id": "GRV-8470",
+    "timestamp": "2026-08-25T10:25:47.472Z",
+    "lastInteraction": "2026-08-25T10:25:47.472Z",
+    "syncedToSheets": false
+  },
+  {
+    "phone": "+919988776655",
+    "name": "LiveUser",
+    "service": "Web Development & Web Apps",
+    "status": "In Progress",
+    "id": "GRV-9511",
+    "timestamp": "2026-08-25T10:40:16.461Z",
+    "lastInteraction": "2026-08-25T10:40:16.461Z",
+    "syncedToSheets": false
+  },
+  {
+    "phone": "+919900112244",
+    "name": "Rahul",
+    "service": "Web Development & Web Apps",
+    "status": "In Progress",
+    "id": "GRV-4600",
+    "timestamp": "2026-08-25T10:46:38.116Z",
+    "lastInteraction": "2026-08-25T10:46:38.116Z",
+    "syncedToSheets": false
+  },
+  {
+    "phone": "+919900112255",
+    "name": "User2",
+    "service": "Web Development & Web Apps",
+    "status": "In Progress",
+    "id": "GRV-4436",
+    "timestamp": "2026-08-25T10:46:38.119Z",
+    "lastInteraction": "2026-08-25T10:46:38.119Z",
+    "syncedToSheets": false
+  },
+  {
+    "phone": "+919900112266",
+    "name": "User3",
+    "service": "AI & WhatsApp Automation",
+    "status": "In Progress",
+    "id": "GRV-9335",
+    "timestamp": "2026-08-25T10:46:38.120Z",
+    "lastInteraction": "2026-08-25T10:46:38.120Z",
+    "syncedToSheets": false
+  },
+  {
+    "phone": "+919988776611",
+    "name": "Karan",
+    "service": "ai-whatsapp",
+    "status": "In Progress",
+    "id": "GRV-7143",
+    "timestamp": "2026-08-25T11:30:37.582Z",
+    "lastInteraction": "2026-08-25T11:30:37.593Z",
+    "syncedToSheets": false,
+    "callbackPhone": "9876543210",
+    "summary": "Captured Contact Info: Name=Karan, CallbackNumber=9876543210"
+  },
+  {
+    "phone": "+919876500112",
+    "name": "Karan",
+    "service": "ai-whatsapp",
+    "status": "In Progress",
+    "id": "GRV-3486",
+    "timestamp": "2026-08-25T11:43:53.863Z",
+    "lastInteraction": "2026-08-25T11:43:53.876Z",
+    "syncedToSheets": false,
+    "callbackPhone": "9876543210",
+    "summary": "Captured Contact Info: Name=Karan, CallbackNumber=9876543210"
+  }
+]

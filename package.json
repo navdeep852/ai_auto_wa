@@ -1,0 +1,32 @@
+{
+  "name": "grovyx-whatsapp-lead-automation",
+  "version": "1.0.0",
+  "description": "WhatsApp AI Lead Qualification & Google Sheets Automation for Grovyx Agency",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "automation",
+    "grovyx",
+    "google-sheets",
+    "ai",
+    "lead-qualification"
+  ],
+  "author": "Grovyx Automation Team",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "cors": "^2.8.5",
+
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "googleapis": "^140.0.0",
+    "pino": "^9.3.2",
+    "qrcode": "^1.5.3"
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+.env
+public/config.js
+
+# Baileys WhatsApp session credentials — treat like a password.
+# Adjust this if your baileysClient.js uses a different folder name.
+auth_info_baileys/
+session/
+wa_auth/
+
+*.log
+.DS_Store
+
